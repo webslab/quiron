@@ -18,8 +18,8 @@
   font-display: swap;
 }
 
-// $primary: #613583;
-// $secondary: teal;
+$primary: #613583;
+$secondary: teal;
 $font-size-base: 1.25rem;
 $font-family-sans-serif:
   "Gilroy",
@@ -73,6 +73,10 @@ jodit:has(.article-video) {
   max-width: 720px;
 
   margin-inline: auto;
+}
+
+div:has(> wl-question.invalid) {
+  border-left: 4px solid $danger;
 }
 
 .article-video {
